@@ -2,7 +2,6 @@
 int main()
 {
     int Number1,Number2;
-    printf("enter Number1 and Number2 values:\n");
     scanf("%d\t%d",&Number1,&Number2);
     if(Number1==Number2){
         printf("Number1 and Number2 are equal");
