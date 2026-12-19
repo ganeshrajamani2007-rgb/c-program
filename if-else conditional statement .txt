@@ -1,0 +1,111 @@
+//if-else conditional statement programs 
+
+
+//problem-1:write a c program to accept two integers and check whether they are equal or not
+//test data: 15 15
+//excepted output:
+//Number1 and Number 2 are equal
+
+
+
+#include<stdio.h>
+int main()
+{
+    int Number1,Number2;
+    printf("enter Number1 and Number2 values:\n");
+    scanf("%d\t%d",&Number1,&Number2);
+    if(Number1==Number2){
+        printf("Number1 and Number2 are equal");
+    }
+    else{
+        printf("Number1 and Number2 are not equal");
+    }
+    return 0;
+}
+
+
+
+
+
+
+//problem-2: write a c program to check the given integer is odd or even.
+//test data:15
+//expected output:
+//15 is odd integer
+
+
+
+
+#include <stdio.h>
+void main()
+{
+   int a;
+   scanf("%d",&a);
+   if(a%2 == 0)
+   {
+    printf(" %d is an even integer",a);
+   }
+   else{
+    printf(" %d is an odd integer",a);
+   }
+}
+
+
+
+
+
+
+
+
+
+//problem-3:write a c program to check whether a given number is positive or negative.
+//test data:15
+//excepted output:
+//15 is positive
+
+
+
+#include<stdio.h>
+void main()
+{
+    int a;
+    scanf("%d",&a);
+    if(a<=0){
+        printf("%d is negative number",a);
+    }
+    else{
+        printf("%d is positive number",a);
+    }
+}
+
+
+
+
+
+
+
+\\problem-4:write a c program that print the perimeter of rectangle using its height and width of rectangle.
+\\expected output:
+\\input the height of rectangle:5
+\\input the width of rectangle:7
+\\perimeter of rectangle is:24.000000
+
+
+
+
+
+
+
+#include <stdio.h>
+int main()
+{
+    int height,width;
+    printf("enter the height of rectangle:");
+    scanf("%d",&height);
+    printf("enter the width of rectangle:");
+    scanf("%d",&width);
+    float perimeter;
+    perimeter=2*(height+width);
+    printf("perimeter of the rectangle is:%f",perimeter);
+    return 0;
+}
