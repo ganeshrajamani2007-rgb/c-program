@@ -1,0 +1,86 @@
+operators concept in c
+
+
+
+\\problem-1:a student purchases a note booka & pen . the notebook cost is Rs.45, & the pen cost Rs.15. write a c program to calculate the \\total amount the student need to pay.
+
+
+
+
+
+
+#include<stdio.h>
+int main()
+{
+    int notebook_cost = 45;
+    int pen_cost = 15;
+    int total_cost = notebook_cost+pen_cost;
+    printf("total cost is %d",total_cost);
+    return 0;
+}
+
+
+
+
+
+
+
+
+\\problem-2:rahul has some money in his saving account and some cash in his wallet, Give both amount calculate his total available money
+
+#include<stdio.h>
+int main()
+{
+    int pizza =100;
+    int puffs =20;
+    int cooldrinks =10;
+    int a,b,c,total_price;
+    
+    
+    printf("enter the no.of pizzas:\t");
+    scanf("%d",&a);
+    printf("enter the no.of puffs:\t");
+    scanf("%d",&b);
+    printf("enter the no.of cooldrinks:");
+    scanf("%d",&c);
+
+     printf("\n\t\t******BILL DETAILS******\n\n");
+    printf("\tS.no\t\tItems\t\t\t\tquantity\n");
+    printf("\t1.\t\tno.of pizzas\t\t:\t%d\n",a);
+    printf("\t2.\t\tno.of puffs\t\t\t:\t%d\n",b);
+    printf("\t3.\t\tno.of cooldrinks\t:\t%d\n\n",c);
+
+    total_price=(pizza*a)+(puffs*b)+(cooldrinks*c);
+    printf("total price=%d\n\n",total_price);
+
+    
+    printf("\t\t\t\tJAI BHALAYA\t\t\n");
+    printf("\t\t******ENJOY THE SHOW******\n");
+    printf("\t\t	MT15 BIKE\n");
+    return 0;
+}
+
+
+
+
+
+#include<stdio.h>
+int main()
+{
+    int saving_amount,wallet_cash,available_money;
+    printf("Enter saving amount:");
+    scanf("%d",&saving_amount);
+    printf("Enter wallet cash:");
+    scanf("%d",&wallet_cash);
+    available_money=saving_amount+wallet_cash;
+    printf("Available money id %d",available_money);
+    return 0;
+}
+
+
+
+
+
+\\problem-3:vorhan want to a movie with his friendin a wave theater and during break time he bought pizzas ,puffs and cooldrinks. consider the following prices :Rs.100/pizza,Rs.20/puffs,Rs.10/cooldrink
+
+
