@@ -1,0 +1,293 @@
+\\functions consept
+
+//Problem statement - SVPP colllege wants to recognize the department which has succeeded in getting the maximum number of placements for this academic year. The departments that have participated in the recruitment drive are CSE,ECE, MECH. Help the college find the department getting maximum placements. Check for all the possible output given in the sample snapshot
+
+//Note: If any input is negative, the output should be "Input is Invalid". If all department has equal number of placements, the output should be None of the department has got the highest placement".  
+
+#include<stdio.h>
+int main()
+{
+    int CSE , ECE , MECH;
+
+    printf("Enter the no of students placed in CSE  : ");
+    scanf("%d", &CSE);
+
+    printf("Enter the no of students placed in ECE  : ");
+    scanf("%d", &ECE);
+
+    printf("Enter the no of students placed in MECH : ");
+    scanf("%d", &MECH);
+
+    if (CSE < 0 || ECE < 0 || MECH < 0) 
+    {
+        printf("Input is Invalid");
+    }
+    else if (CSE == ECE && ECE == MECH) 
+    {
+        printf("None of the department has got the highest placement");
+        
+    }
+    else if (cse == ece && cse > mech) 
+    {
+        printf("Highest placement\nCSE\nECE");
+    }
+    else if (mech == ece && mech > cse) 
+    {
+        printf("Highest placement\nECE\nMECH");
+    }
+    else if (cse == mech && cse > ece ) 
+    {
+        printf("Highest placement\nCSE\nMECH");
+    }
+    else if (cse > ece && cse > mech) 
+    {
+           printf("Highest placement CSE");
+    }
+    else if (ece > cse && ece > mech) 
+    {
+        printf("Highest placement ECE");
+    }
+    else if (mech > cse && mech > ece) 
+    {
+        printf("Highest placement MECH");
+    }
+    
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+// Problem statement : To check whether given year is leap year or not
+
+#include <stdio.h>
+int main()
+{
+    int year;
+    
+    scanf("%d",&year);
+    
+    if(year<=9999)
+    {
+        if(year % 400 ==  0 || (year % 4 ==0 && year % 100 != 0))
+        {
+            printf("leap year");
+        }
+        else
+        {
+            printf("not leap year");
+        }
+    }
+    return 0;
+}
+
+
+
+
+
+
+
+
+//using functions
+
+
+#include<stdio.h>
+
+int add(int a, int b, int c)
+{
+   int result = a + b + c;
+   printf("\nAddition of 3 values : %d\n",result);
+}
+
+int sub(int a, int b, int c)
+{
+   int result = a - b - c;
+   printf("\nSubtraction of 3 values : %d\n",result);
+}
+
+int lower_case()
+{
+   char i = 'a';
+   while (i <= 'z') {
+       printf("%c\t", i);
+       i++;
+   }
+}
+
+int upper_case()
+{
+   char i = 'A';
+  
+   do {
+      printf("%c\t", i);
+      i++;
+      
+   } while (i <= 'Z');
+}
+
+int multi(int a, int b)
+{
+   int result = a * b;
+   printf("\nMultipliction of 2 values : %d\n",result);
+
+}
+
+int main()
+{
+   upper_case();
+   printf("\n\n");
+   lower_case();
+   printf("\n");
+   add(10 , 20 , 30);
+   sub(20 , 10 , 5);
+   multi(10,2);
+   
+}
+
+
+
+
+\\implement a c program to print hello_world with the help of functions
+#include <stdio.h>
+void hello_world()
+{
+    printf("Hello, World!\n");
+}
+void main()
+{
+    hello_world();
+    hello_world();
+}
+
+
+
+
+
+\\implement a c program that can print all upper case charrecters with the help of functions
+#include <stdio.h>
+
+void alpha(void)
+{
+    char i = 'A';
+    while (i <= 'Z') {
+        printf("%c\t", i);
+        i++;
+    }
+    printf("\n");
+}
+
+int main(void)
+{
+    alpha();
+    return 0;
+}
+
+
+
+
+\\implement a c program that can perform addition of three numbers using functions
+#include <stdio.h>
+int addition(int a,int b,int c)
+{
+    int value = a+b+c;
+    return value;
+}
+int main(){
+    int functionresult = addition(10 , 20 , 30);
+    printf("%d",functionresult);
+    return 0;
+}
+
+
+
+
+
+\\implement a c program maximum of 3 large float values
+#include <stdio.h>
+double max_of_3(double a , double b , double c)
+{
+    if(a > b && a > c)
+    {
+        return a;
+    }
+    else if(b>a && b>c)
+    {
+        return b;
+    }
+    else{
+        return c;
+    }
+}
+
+
+
+int main()
+{
+     double result;
+    result = max_of_3(10.369525846,45.840679147,85.3383694);
+    printf("%.7f",result);
+    return 0;
+}
+
+
+
+
+
+\\impement a c program that can have a banking application entery,withdraw, returnbalance,exit,deposite using functions
+#include <stdio.h>
+int min_balance=1000;
+void entery()
+{
+     printf("\t*****WELCOME TO MY BANK******\n");
+}
+void withdraw(int amount){
+    printf("please enter the amount to withdraw:\t");
+    scanf("%d",&amount);
+    min_balance = min_balance - amount;
+    printf("\twithdrawl successfull\n");
+}
+int return_balance(){
+    printf("balance is %d", min_balance);
+}
+void deposite(int amount){
+    printf("please enter the amount to deposite:\t");
+    scanf("%d\n",&amount);
+    min_balance = min_balance + amount;
+    printf("deposited successfull\n");
+}
+void Exit(){
+    printf("\n......Thank you for choosing MY BANK !! Visit Again......\n");
+}
+void main()
+{ 
+    
+    int d,choice;
+    entery();
+    do{
+        printf("1.withdraw\n");
+        printf("2.deposite\n");
+        printf("3.return_balance\n");
+        printf("4.exit\n");
+        printf("enter a choice:");
+    scanf("%d",&choice);
+    switch(choice){
+    case 1: withdraw(100);
+           break;
+    case 2: deposite(500);
+           break;
+    case 3:return_balance();
+           break;
+    case 4: Exit();
+           break;
+    default:
+    printf("please enter a valide choice");
+   }
+ }
+ while(choice!=5 );
+}
