@@ -1,0 +1,52 @@
+\\banking applictions that can show withdraw,deposite,remaining balance and exit using c program
+#include <stdio.h>
+int min_balance=1000;
+void entery()
+{
+     printf("\t*****WELCOME TO MY BANK******\n");
+}
+void withdraw(int amount){
+    printf("please enter the amount to withdraw:\t");
+    scanf("%d",&amount);
+    min_balance = min_balance - amount;
+    printf("\twithdrawl successfull\n");
+}
+int return_balance(){
+    printf("balance is %d", min_balance);
+}
+void deposite(int amount){
+    printf("please enter the amount to deposite:\t");
+    scanf("%d\n",&amount);
+    min_balance = min_balance + amount;
+    printf("deposited successfull\n");
+}
+void Exit(){
+    printf("\n......Thank you for choosing MY BANK !! Visit Again......\n");
+}
+void main()
+{ 
+    
+    int d,choice;
+    entery();
+    do{
+        printf("1.withdraw\n");
+        printf("2.deposite\n");
+        printf("3.return_balance\n");
+        printf("4.exit\n");
+        printf("enter a choice:");
+    scanf("%d",&choice);
+    switch(choice){
+    case 1: withdraw(100);
+           break;
+    case 2: deposite(500);
+           break;
+    case 3:return_balance();
+           break;
+    case 4: Exit();
+           break;
+    default:
+    printf("please enter a valide choice");
+   }
+ }
+ while(choice!=5 );
+}
