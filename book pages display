@@ -1,0 +1,29 @@
+// the pagess of a book consist of 100 papers and the user give the turn number the turn have pagenumber was displayed
+#include<stdio.h>
+int main()
+{
+    int n;
+
+    printf("please enter the no of turns:");
+    scanf("%d",&n);
+
+    int left =(n*2)-2;
+    int right=left+1;
+
+
+    
+    if(right<=100){
+    printf("turns-%d = left-%d ,right-%d",n,left,right);
+    }
+    else if(n=1){
+        printf("turn-%d = left-none , right-1");
+    }
+    else if(n=50){
+        printf("turn-%d = left-100 , right-none");
+    }
+    else{
+    printf("book consist of 100 pages only!!");
+    }
+
+    return 0;
+}
