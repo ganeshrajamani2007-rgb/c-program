@@ -1,0 +1,60 @@
+\\students details using array
+#include <stdio.h>
+
+int main()
+{
+    char roll_no[] = {"25G01A05P2"};
+    long long mobile_no[] = {9441925492};
+
+    printf("%s & %lld\n", roll_no, mobile_no);
+    return 0;
+}
+
+
+
+\\reverse of an array elements
+#include <stdio.h>
+int main()
+{
+   int n;
+   int arr[n];
+   printf("the no of elements to store in array:");
+   scanf("%d",&n);
+   printf("input %d no of elements in array:\n",n);
+
+   for(int i=0 ; i < n ; i++)
+   {
+      printf("element - %d : ",i);
+      scanf("%d",&arr[i]);
+   }
+   printf("the values stored in array are:");
+   for(int i=0 ; i < n ; i++)
+   {
+    printf("%d ",arr[i]);
+   }
+   printf("\nthe values stored in array in revers array:\n");
+   for(int i=n-1 ; i>=0 ; i--)
+   {
+    printf("%d ",arr[i]);
+   }
+
+}
+
+
+
+
+\\arrays stores students details
+#include <stdio.h>
+
+int main()
+{
+    char roll_no[] = {"25G01A05P2"};
+    long long mobile_no[] = {9441928};
+
+    printf("%s & %lld\n", roll_no, mobile_no);
+    return 0;
+}
+
+
+
+
